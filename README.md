@@ -16,6 +16,4 @@
 # 📈 Contribution Graph:
 ![Contribution Graph](https://ghchart.rshah.org/39d353/neelutekar)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=neelutekar&theme=github-compact&hide_border=false&area=true)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
