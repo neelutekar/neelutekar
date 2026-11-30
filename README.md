@@ -13,4 +13,7 @@
 ![](https://streak-stats.demolab.com/?user=neelutekar&theme=dark&hide_border=false&v=2)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=neelutekar&theme=dark&hide_border=false&layout=compact&v=2)
 
+# 📈 Contribution Graph:
+![](https://github-readme-activity-graph.vercel.app/graph?username=neelutekar&theme=github-compact&hide_border=false&area=true)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
