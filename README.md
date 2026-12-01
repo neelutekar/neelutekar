@@ -1,7 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Neel%20Utekar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20%7C%20Cybersecurity%20%7C%20Full-Stack&descAlignY=58&descSize=16)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Neel+Utekar;B.Tech+Computer+Engineering+Student;Cybersecurity+Enthusiast;Full-Stack+Developer;Always+learning,+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Neel+Utekar;B.Tech+Computer+Engineering+Student;Intern+%40+JNPA+Vigilance+Department;Cybersecurity+Enthusiast;Full-Stack+Developer;Always+learning,+always+building" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -18,6 +18,7 @@
 ```java
 public class NeelUtekar {
     String role        = "B.Tech Computer Engineering Student";
+    String internship  = "Intern @ JNPA (Jawaharlal Nehru Port Authority) — Vigilance Department";
     String[] interests = {"Software Development", "Cybersecurity", "Web Technologies"};
     String[] learning  = {"Data Structures & Algorithms", "Java", "Full-Stack Development"};
     String[] loves     = {"Hackathons", "Teamwork", "Building real-world solutions"};
@@ -25,10 +26,16 @@ public class NeelUtekar {
 }
 ```
 
+## 💼 Experience
+
+**Intern — Vigilance Department, JNPA (Jawaharlal Nehru Port Authority)**
+- 🔐 Building the **Vigilance Clearance Portal**, an in-house web application that digitises the vigilance clearance process
+- 🔄 Multi-level approval workflow with role-based access, case tracking and secure document handling
+- 🛠️ Built with **Python, Flask, SQLite, Jinja2 and Bootstrap**, for deployment on the organisation's internal network
+
 ## 🔭 Currently Working On
 
-- 🏫 **CampusCare** — College Lab IT Support portal (frontend)
-- 🧬 **AMR Prediction** — ML model predicting antibiotic resistance in *Klebsiella pneumoniae*
+- 🏛️ Vigilance Clearance Portal at JNPA
 - 🌱 Sharpening DSA in Java every day
 
 ---
