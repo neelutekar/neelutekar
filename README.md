@@ -10,15 +10,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=1f6feb&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=B.Tech+Computer+Engineering+Student;Intern+%40+JNPA+Vigilance+Department;Full-Stack+Developer;Cybersecurity+Enthusiast;Always+learning,+always+building" alt="Typing SVG" />
 </p>
 
-<!-- ===================== BADGES ===================== -->
-<p align="center">
-  <a href="https://github.com/neelutekar?tab=followers"><img src="https://img.shields.io/github/followers/neelutekar?label=Followers&amp;style=for-the-badge&amp;color=58a6ff&amp;labelColor=0d1117&amp;logo=github&amp;logoColor=79c0ff" /></a>
-  <a href="https://github.com/neelutekar?tab=repositories"><img src="https://img.shields.io/github/stars/neelutekar?label=Stars&amp;style=for-the-badge&amp;color=1f6feb&amp;labelColor=0d1117&amp;logo=github&amp;logoColor=79c0ff" /></a>
-  <img src="https://komarev.com/ghpvc/?username=neelutekar&amp;label=Profile+Views&amp;color=79c0ff&amp;style=for-the-badge" />
-</p>
-
-<br>
-
 <!-- ===================== ABOUT ME ===================== -->
 <h2 align="center">👨‍💻 About Me</h2>
 
