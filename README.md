@@ -1,81 +1,126 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Neel%20Utekar&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20%7C%20Cybersecurity%20%7C%20Full-Stack&descAlignY=58&descSize=16)
+<!-- ===================== BANNER (light / dark) ===================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2b1a24,50:8f3d67,100:EF93C4&amp;height=200&amp;section=header&amp;text=Neel%20Utekar&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:F8BBD0,50:EF93C4,100:FF69B4&amp;height=200&amp;section=header&amp;text=Neel%20Utekar&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn" />
+  <img width="100%" alt="banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2b1a24,50:8f3d67,100:EF93C4&amp;height=200&amp;section=header&amp;text=Neel%20Utekar&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn" />
+</picture>
+
+<!-- ===================== TITLE + TYPING ===================== -->
+<h1 align="center">Hey there, I'm Neel Utekar 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Neel+Utekar;B.Tech+Computer+Engineering+Student;Intern+%40+JNPA+Vigilance+Department;Cybersecurity+Enthusiast;Full-Stack+Developer;Always+learning,+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=FF69B4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=B.Tech+Computer+Engineering+Student;Intern+%40+JNPA+Vigilance+Department;Full-Stack+Developer;Cybersecurity+Enthusiast;Always+learning,+always+building" alt="Typing SVG" />
+</p>
+
+<!-- ===================== PINK BADGES ===================== -->
+<p align="center">
+  <a href="https://github.com/neelutekar?tab=followers"><img src="https://img.shields.io/github/followers/neelutekar?label=Followers&amp;style=for-the-badge&amp;color=EF93C4&amp;labelColor=2b1a24&amp;logo=github&amp;logoColor=F8BBD0" /></a>
+  <a href="https://github.com/neelutekar?tab=repositories"><img src="https://img.shields.io/github/stars/neelutekar?label=Stars&amp;style=for-the-badge&amp;color=FF69B4&amp;labelColor=2b1a24&amp;logo=github&amp;logoColor=F8BBD0" /></a>
+  <img src="https://komarev.com/ghpvc/?username=neelutekar&amp;label=Profile+Views&amp;color=F8BBD0&amp;style=for-the-badge" />
+</p>
+
+<br>
+
+<!-- ===================== ABOUT ME ===================== -->
+<h2 align="center">💖 About Me</h2>
+
+<table align="center">
+  <tr>
+    <td width="65%" valign="middle">
+      <p>👋 Hi! I'm <b>Neel Utekar</b>, a <b>B.Tech Computer Engineering</b> student passionate about technology, innovation and cybersecurity.</p>
+      <p>💼 Currently an <b>Intern in the Vigilance Department at JNPA</b> (Jawaharlal Nehru Port Authority)</p>
+      <p>🔭 Building the <b>Vigilance Clearance Portal</b>, an in-house web app with Python, Flask &amp; SQLite</p>
+      <p>📈 Previously a <b>Business Operations &amp; Data Intern</b> at My Assets Saarthi</p>
+      <p>🌱 Currently sharpening <b>Data Structures &amp; Algorithms in Java</b> and <b>full-stack development</b></p>
+      <p>🤝 Love hackathons, teamwork and building real-world solutions</p>
+      <p>📫 Reach me at <b>neelutekar@gmail.com</b></p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/neelutekar.png" width="100%" alt="Neel Utekar" style="border-radius:50%" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ===================== TECH STACK ===================== -->
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<!-- Edit the list after ?i= to match your skills. All icon names: https://skillicons.dev -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,latex,spring,maven,django,flask,fastapi,nodejs,nextjs,vite,bootstrap,flutter,mysql,mongodb,firebase,gcp,vercel,netlify,git,github,figma&amp;perline=8&amp;theme=dark" alt="tech stack" />
+</p>
+
+<br>
+
+<!-- ===================== GITHUB STATS ===================== -->
+<h2 align="center">📊 GitHub Streak &amp; Activity</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=neelutekar&amp;background=0d1117&amp;border=EF93C4&amp;stroke=EF93C4&amp;ring=FF69B4&amp;fire=EF93C4&amp;currStreakNum=F8BBD0&amp;sideNums=F8BBD0&amp;currStreakLabel=FF69B4&amp;sideLabels=EF93C4&amp;dates=F8BBD0" alt="streak stats" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/neel-utekar"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/imNeelUtekar"><img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="mailto:neelutekar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=neelutekar&color=36BCF7&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=neelutekar&amp;bg_color=0d1117&amp;color=F8BBD0&amp;line=FF69B4&amp;point=EF93C4&amp;area=true&amp;area_color=EF93C4&amp;title_color=FF69B4&amp;hide_border=true" alt="activity graph" />
 </p>
 
----
+<br>
 
-## 👨‍💻 About Me
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+<h2 align="center">🐍 Contribution Snake</h2>
 
-```java
-public class NeelUtekar {
-    String role        = "B.Tech Computer Engineering Student";
-    String internship  = "Intern @ JNPA (Jawaharlal Nehru Port Authority) — Vigilance Department";
-    String[] interests = {"Software Development", "Cybersecurity", "Web Technologies"};
-    String[] learning  = {"Data Structures & Algorithms", "Java", "Full-Stack Development"};
-    String[] loves     = {"Hackathons", "Teamwork", "Building real-world solutions"};
-    String mindset     = "Quick learner, always exploring new tools 🚀";
-}
-```
+<!--
+  HOW TO ENABLE THE SNAKE:
+  1. In this repo, create the file .github/workflows/snake.yml
+  2. Paste this into it and commit:
 
-## 💼 Experience
+  name: Generate Snake
+  on:
+    schedule:
+      - cron: "0 0 * * *"
+    workflow_dispatch:
+  permissions:
+    contents: write
+  jobs:
+    generate:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: Platane/snk@v3
+          with:
+            github_user_name: ${{ github.repository_owner }}
+            outputs: |
+              dist/snake-pink.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161b22,#5c2b45,#8f3d67,#c4558c,#EF93C4
+              dist/snake-pink-light.svg?color_snake=#FF69B4&color_dots=#ebedf0,#F8BBD0,#EF93C4,#e06fa8,#FF69B4
+        - uses: crazy-max/ghaction-github-pages@v4
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-**Intern — Vigilance Department, JNPA (Jawaharlal Nehru Port Authority)**
-- 🔐 Building the **Vigilance Clearance Portal**, an in-house web application that digitises the vigilance clearance process
-- 🔄 Multi-level approval workflow with role-based access, case tracking and secure document handling
-- 🛠️ Built with **Python, Flask, SQLite, Jinja2 and Bootstrap**, for deployment on the organisation's internal network
-
-## 🔭 Currently Working On
-
-- 🏛️ Vigilance Clearance Portal at JNPA
-- 🌱 Sharpening DSA in Java every day
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**<br>
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
-**Frameworks & Libraries**<br>
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-**Databases & Cloud**<br>
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-
-**Tools**<br>
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=neelutekar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&v=2" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=neelutekar&theme=tokyonight&hide_border=true&layout=compact&v=2" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=neelutekar&theme=tokyonight&hide_border=true&v=2" />
-</p>
-
----
-
-## 🐍 Contribution Snake
+  3. Go to Actions > Generate Snake > Run workflow
+-->
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neelutekar/neelutekar/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/neelutekar/neelutekar/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neelutekar/neelutekar/output/snake-pink.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/neelutekar/neelutekar/output/snake-pink-light.svg" />
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/neelutekar/neelutekar/output/snake-pink.svg" />
   </picture>
 </p>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer)
+<br>
+
+<!-- ===================== CONNECT ===================== -->
+<h2 align="center">🌸 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://linkedin.com/in/neel-utekar"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://x.com/imNeelUtekar"><img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&amp;logo=x&amp;logoColor=white" /></a>
+  <a href="mailto:neelutekar@gmail.com"><img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:EF93C4,50:8f3d67,100:2b1a24&amp;height=120&amp;section=footer" />
+</p>
